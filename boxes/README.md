@@ -2,7 +2,7 @@
 
 Steven Hou · December 18, 2026 · Computer-assisted proof
 
-From 22 boxes onward, one digit determines the winner of a closed row. Both players can cut anywhere. A second proof constructs an optimal line using only short cuts.
+In a one-row Swedish misère Dots-and-Boxes game with n ≥ 22 boxes, First draws for even n, loses by one if n ends in 3 or 5, and wins by one if n ends in 1, 7 or 9.
 
 [Paper](paper.md) · [PDF](paper.pdf) · [Website](https://stevehou.com/work/game-theory/2026-12-18/boxes) · [Code and data](source/) · [Suite index](https://github.com/Steve8323/game-theory-suite)
 
