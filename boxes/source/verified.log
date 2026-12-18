@@ -1,0 +1,7 @@
+Exact tables for s=7..13, including every possible 4-count, verified
+Uniform reserve inequalities verified, including both eventual parity classes
+Unrestricted root margins n=2..28 [-2, -3, 4, 5, 6, 5, 4, 3, 2, 1, 0, -1, -2, -1, 0, 1, 2, 1, 2, 1, 0, -1, 0, -1, 0, 1, 0]
+Direct all-partition checks through 25 boxes 1958
+Certified A >= 2 using 10415 representatives and 346882 reply checks
+Restricted optimal path checks PASS for n=4..400, unrestricted minimax at every visited position through n=28
+Direct physical edge-set check PASS for n=2..15, 32766 positions
